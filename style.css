@@ -5,24 +5,24 @@
 }
 
 :root {
-  --paper: #f6f1e7;
-  --paper-dot: #ddd4c2;
-  --card: #fcfaf5;
-  --ink: #1e1c19;
-  --muted: #655f55;
-  --border: #dcd3c1;
-  --forest: #1f4d3a;
-  --forest-soft: #e2efe8;
-  --terra: #c25435;
-  --terra-soft: #f7e5dc;
-  --ochre: #b87a1e;
-  --ochre-soft: #f6ebd4;
-  --cobalt: #295674;
-  --cobalt-soft: #e0ecf4;
+  --paper: #f8f7f4;
+  --paper-dot: #dfe3ec;
+  --card: #ffffff;
+  --ink: #161b26;
+  --muted: #596375;
+  --border: #d7dde8;
+  --primary: #1d4e89;
+  --primary-soft: #e5effa;
+  --coral: #d95d39;
+  --coral-soft: #fdece6;
+  --teal: #1b7a78;
+  --teal-soft: #e2f3f2;
+  --amber: #c48418;
+  --amber-soft: #fcf1d6;
 }
 
 ::selection {
-  background: var(--ochre-soft);
+  background: var(--primary-soft);
   color: var(--ink);
 }
 
@@ -44,7 +44,7 @@ body {
 }
 
 a {
-  color: var(--forest);
+  color: var(--primary);
   text-decoration: underline;
   text-decoration-style: dotted;
   text-decoration-thickness: 1.5px;
@@ -53,13 +53,13 @@ a {
 }
 
 a:hover {
-  color: var(--terra);
+  color: var(--coral);
   text-decoration-style: solid;
 }
 
 a:focus-visible,
 button:focus-visible {
-  outline: 2px solid var(--terra);
+  outline: 2px solid var(--coral);
   outline-offset: 3px;
 }
 
@@ -83,7 +83,7 @@ button:focus-visible {
   position: sticky;
   top: 0;
   z-index: 50;
-  background: rgba(246, 241, 231, 0.95);
+  background: rgba(248, 247, 244, 0.94);
   backdrop-filter: blur(6px);
   display: flex;
   justify-content: space-between;
@@ -111,12 +111,12 @@ button:focus-visible {
   width: 9px;
   height: 9px;
   border-radius: 50%;
-  background: var(--terra);
+  background: var(--coral);
   display: inline-block;
 }
 
 .wordmark:hover {
-  color: var(--forest);
+  color: var(--primary);
   text-decoration: none;
 }
 
@@ -135,7 +135,7 @@ button:focus-visible {
 }
 
 .topbar-right a:hover {
-  color: var(--forest);
+  color: var(--primary);
   text-decoration: underline;
   text-underline-offset: 4px;
 }
@@ -152,7 +152,7 @@ button:focus-visible {
 }
 
 .mono-btn:hover {
-  color: var(--terra);
+  color: var(--coral);
 }
 
 /* HERO */
@@ -171,8 +171,8 @@ button:focus-visible {
   gap: 0.45rem;
   font-family: 'IBM Plex Mono', monospace;
   font-size: 0.74rem;
-  color: var(--forest);
-  background: var(--forest-soft);
+  color: var(--primary);
+  background: var(--primary-soft);
   padding: 0.25rem 0.65rem;
   border-radius: 4px;
   margin-bottom: 1.1rem;
@@ -180,7 +180,7 @@ button:focus-visible {
 
 .intro-title {
   font-family: 'Newsreader', Georgia, serif;
-  font-size: clamp(1.75rem, 4.2vw, 2.55rem);
+  font-size: clamp(1.65rem, 4.2vw, 2.55rem);
   font-weight: 400;
   line-height: 1.2;
   letter-spacing: -0.02em;
@@ -189,12 +189,12 @@ button:focus-visible {
 
 .intro-title em {
   font-style: italic;
-  color: var(--terra);
+  color: var(--coral);
 }
 
 .intro-copy {
   color: var(--muted);
-  font-size: 0.97rem;
+  font-size: clamp(0.94rem, 1.8vw, 0.97rem);
   line-height: 1.75;
   margin-bottom: 1.35rem;
 }
@@ -203,9 +203,9 @@ button:focus-visible {
   display: flex;
   align-items: flex-start;
   gap: 0.65rem;
-  background: var(--ochre-soft);
-  border: 1px solid #e4cfa2;
-  border-left: 3.5px solid var(--ochre);
+  background: var(--teal-soft);
+  border: 1px solid #bce0de;
+  border-left: 3.5px solid var(--teal);
   border-radius: 6px;
   padding: 0.85rem 1rem;
   font-size: 0.9rem;
@@ -214,14 +214,14 @@ button:focus-visible {
 }
 
 .now-note .icon {
-  color: var(--ochre);
+  color: var(--teal);
   margin-top: 3px;
 }
 
 .now-label {
   font-family: 'IBM Plex Mono', monospace;
   font-size: 0.72rem;
-  color: var(--ochre);
+  color: var(--teal);
   font-weight: 500;
   margin-right: 0.45rem;
 }
@@ -247,21 +247,22 @@ button:focus-visible {
   font-size: 0.78rem;
   color: var(--ink);
   text-decoration: none;
+  cursor: pointer;
   transition: transform 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
 }
 
 .pill-link:hover {
   transform: translate(-1px, -1px);
-  border-color: var(--forest);
-  box-shadow: 3px 3px 0 var(--forest-soft);
-  color: var(--forest);
+  border-color: var(--primary);
+  box-shadow: 3px 3px 0 var(--primary-soft);
+  color: var(--primary);
   text-decoration: none;
 }
 
-.pill-link.terra:hover {
-  border-color: var(--terra);
-  box-shadow: 3px 3px 0 var(--terra-soft);
-  color: var(--terra);
+.pill-link.coral:hover {
+  border-color: var(--coral);
+  box-shadow: 3px 3px 0 var(--coral-soft);
+  color: var(--coral);
 }
 
 .hero-art-frame {
@@ -269,7 +270,7 @@ button:focus-visible {
   border: 1.5px solid var(--ink);
   border-radius: 10px;
   padding: 0.75rem;
-  box-shadow: 6px 6px 0 var(--border);
+  box-shadow: 6px 6px 0 var(--primary-soft);
 }
 
 .hero-art-frame img {
@@ -315,7 +316,7 @@ button:focus-visible {
   font-family: 'IBM Plex Mono', monospace;
   font-size: 0.8rem;
   font-weight: 500;
-  color: var(--forest);
+  color: var(--primary);
   letter-spacing: 0.03em;
   margin-bottom: 1.35rem;
 }
@@ -344,17 +345,17 @@ button:focus-visible {
 }
 
 .filter-tab:hover {
-  border-color: var(--ink);
-  color: var(--ink);
+  border-color: var(--primary);
+  color: var(--primary);
 }
 
 .filter-tab.active {
-  background: var(--forest);
-  border-color: var(--forest);
+  background: var(--primary);
+  border-color: var(--primary);
   color: #ffffff;
 }
 
-/* PROJECTS GRID */
+/* PROJECTS GRID (CLICKABLE CARDS) */
 .project-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -363,24 +364,42 @@ button:focus-visible {
 }
 
 .project-card {
+  position: relative;
   display: flex;
   flex-direction: column;
   background: var(--card);
   border: 1.5px solid var(--border);
   border-radius: 10px;
   overflow: hidden;
+  cursor: pointer;
   box-shadow: 4px 4px 0 var(--border);
   transition: transform 0.16s ease, border-color 0.16s ease, box-shadow 0.16s ease;
 }
 
 .project-card:hover {
   transform: translate(-2px, -2px);
-  border-color: var(--ink);
-  box-shadow: 6px 6px 0 var(--paper-dot);
+  border-color: var(--primary);
+  box-shadow: 6px 6px 0 var(--primary-soft);
+}
+
+.project-card:hover .project-name {
+  color: var(--primary);
 }
 
 .project-card.is-hidden {
   display: none;
+}
+
+.project-card .card-main-link::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+}
+
+.project-card .card-secondary-link {
+  position: relative;
+  z-index: 2;
 }
 
 .project-visual {
@@ -410,6 +429,7 @@ button:focus-visible {
   letter-spacing: -0.01em;
   color: var(--ink);
   margin-bottom: 0.4rem;
+  transition: color 0.15s ease;
 }
 
 .project-desc {
@@ -433,20 +453,20 @@ button:focus-visible {
   font-size: 0.68rem;
   padding: 0.18rem 0.5rem;
   border-radius: 4px;
-  background: var(--paper-tint);
+  background: #eff2f6;
   color: var(--ink);
 }
 
-.tag.forest { background: var(--forest-soft); color: var(--forest); }
-.tag.terra  { background: var(--terra-soft); color: var(--terra); }
-.tag.ochre  { background: var(--ochre-soft); color: #8c5a10; }
-.tag.cobalt { background: var(--cobalt-soft); color: var(--cobalt); }
+.tag.primary { background: var(--primary-soft); color: var(--primary); }
+.tag.coral   { background: var(--coral-soft); color: var(--coral); }
+.tag.teal    { background: var(--teal-soft); color: var(--teal); }
+.tag.amber   { background: var(--amber-soft); color: #8c5a10; }
 
 .project-links {
   display: flex;
   align-items: center;
   flex-wrap: wrap;
-  gap: 0.65rem;
+  gap: 0.75rem;
   font-family: 'IBM Plex Mono', monospace;
   font-size: 0.76rem;
 }
@@ -472,10 +492,10 @@ button:focus-visible {
   padding: 1.1rem 1.15rem;
 }
 
-.tool-card.forest { border-top-color: var(--forest); }
-.tool-card.ochre  { border-top-color: var(--ochre); }
-.tool-card.terra  { border-top-color: var(--terra); }
-.tool-card.cobalt { border-top-color: var(--cobalt); }
+.tool-card.primary { border-top-color: var(--primary); }
+.tool-card.coral   { border-top-color: var(--coral); }
+.tool-card.teal    { border-top-color: var(--teal); }
+.tool-card.amber   { border-top-color: var(--amber); }
 
 .tool-head {
   display: flex;
@@ -497,10 +517,10 @@ button:focus-visible {
   justify-content: center;
 }
 
-.tool-card.forest .tool-icon { background: var(--forest-soft); color: var(--forest); }
-.tool-card.ochre .tool-icon  { background: var(--ochre-soft); color: var(--ochre); }
-.tool-card.terra .tool-icon  { background: var(--terra-soft); color: var(--terra); }
-.tool-card.cobalt .tool-icon { background: var(--cobalt-soft); color: var(--cobalt); }
+.tool-card.primary .tool-icon { background: var(--primary-soft); color: var(--primary); }
+.tool-card.coral .tool-icon   { background: var(--coral-soft); color: var(--coral); }
+.tool-card.teal .tool-icon    { background: var(--teal-soft); color: var(--teal); }
+.tool-card.amber .tool-icon   { background: var(--amber-soft); color: var(--amber); }
 
 .tool-tags {
   display: flex;
@@ -531,12 +551,12 @@ button:focus-visible {
   width: 10px;
   height: 10px;
   border-radius: 50%;
-  background: var(--forest);
+  background: var(--primary);
   border: 2px solid var(--paper);
 }
 
-.timeline li.terra::before {
-  background: var(--terra);
+.timeline li.coral::before {
+  background: var(--coral);
 }
 
 .time-date {
@@ -599,14 +619,14 @@ button:focus-visible {
 }
 
 .status-tag.active {
-  color: var(--forest);
+  color: var(--teal);
 }
 
 .status-dot {
   width: 6px;
   height: 6px;
   border-radius: 50%;
-  background: var(--forest);
+  background: var(--teal);
 }
 
 /* OUTSIDE OF CODE */
@@ -636,22 +656,22 @@ button:focus-visible {
 }
 
 .interest-chip .icon {
-  color: var(--terra);
+  color: var(--coral);
 }
 
 /* CONTACT BANNER */
 .contact-card {
   margin-top: 2.5rem;
-  background: var(--forest);
+  background: #16365d;
   color: var(--paper);
   border-radius: 12px;
   padding: clamp(1.5rem, 4vw, 2.25rem);
-  box-shadow: 6px 6px 0 var(--ochre-soft);
+  box-shadow: 6px 6px 0 var(--coral-soft);
   scroll-margin-top: 5rem;
 }
 
 .contact-card .block-title {
-  color: #b9d7c8;
+  color: #a9c7ea;
   margin-bottom: 0.6rem;
 }
 
@@ -688,7 +708,7 @@ button:focus-visible {
 
 .contact-btn:hover {
   transform: translateY(-1px);
-  background: var(--ochre-soft);
+  background: var(--coral-soft);
   color: var(--ink);
   text-decoration: none;
 }
