@@ -1,7 +1,7 @@
 (() => {
   const langToggle = document.getElementById('langToggle');
   const filterButtons = Array.from(document.querySelectorAll('.filter-tab'));
-  const projectItems = Array.from(document.querySelectorAll('.project-item'));
+  const projectCards = Array.from(document.querySelectorAll('.project-card'));
   const copyBtns = [
     document.getElementById('copyEmailBtn'),
     document.getElementById('copyEmailBtnFooter'),
@@ -44,21 +44,22 @@
         b.setAttribute('aria-pressed', String(active));
       });
 
-      projectItems.forEach((item) => {
-        const cats = (item.dataset.cat || '').split(/\s+/);
+      projectCards.forEach((card) => {
+        const cats = (card.dataset.cat || '').split(/\s+/);
         const match = filter === 'all' || cats.includes(filter);
-        item.classList.toggle('is-hidden', !match);
+        card.classList.toggle('is-hidden', !match);
       });
     });
   });
 
   copyBtns.forEach((btn) => {
     btn.addEventListener('click', async () => {
+      const labelEl = btn.querySelector('[data-tr][data-en]') || btn;
       try {
         await navigator.clipboard.writeText('kll.aye.07@gmail.com');
-        btn.textContent = currentLang === 'tr' ? '[kopyalandı]' : '[copied]';
+        labelEl.textContent = currentLang === 'tr' ? 'kopyalandı' : 'copied';
         setTimeout(() => {
-          btn.textContent = currentLang === 'tr' ? '[kopyala]' : '[copy]';
+          labelEl.textContent = currentLang === 'tr' ? 'kopyala' : 'copy';
         }, 1800);
       } catch {
         window.location.href = 'mailto:kll.aye.07@gmail.com';
