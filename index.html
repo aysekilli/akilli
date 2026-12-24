@@ -2,500 +2,232 @@
 <html lang="tr">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>ayşe kıllı</title>
-  <meta name="description" content="Ayşe Kıllı — 4. sınıf bilgisayar mühendisliği öğrencisi. Makine öğrenmesi, computer vision, veri temizleme araçları ve ağ güvenliği üzerine notlar ve projeler.">
-  <meta property="og:title" content="ayşe kıllı">
-  <meta property="og:description" content="Makine öğrenmesi, computer vision, veri araçları ve yazılım projeleri.">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ayşe Kıllı</title>
+  <meta name="description" content="Ayşe Kıllı, bilgisayar mühendisliği öğrencisi. Makine öğrenmesi, görüntü işleme, Sözcüklük, KONSEY ve küçük yazılım araçları.">
+  <meta property="og:title" content="Ayşe Kıllı">
+  <meta property="og:description" content="Makine öğrenmesi, görüntü işleme, Sözcüklük, KONSEY ve küçük yazılım araçları.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://aysekilli.github.io/akilli/">
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23ffffff'/%3E%3Crect x='1' y='1' width='62' height='62' fill='none' stroke='%230a0a0a' stroke-width='2'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Arial,sans-serif' font-weight='800' font-size='26' fill='%232b3dff'%3Eak%3C/text%3E%3C/svg%3E">
+  <meta property="og:image" content="https://aysekilli.github.io/akilli/assets/og.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#DCE9F5">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath d='M24 4h16v14h12q6 0 6 6v30q0 6-6 6H12q-6 0-6-6V24q0-6 6-6h12z' fill='%23FFD21F'/%3E%3Ccircle cx='32' cy='14' r='4' fill='%2314213B'/%3E%3Ctext x='32' y='49' text-anchor='middle' font-family='Arial' font-weight='900' font-size='26' fill='%2314213B'%3Eak%3C/text%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,100..900;1,62..125,100..900&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=10">
+  <link href="https://fonts.googleapis.com/css2?family=Gabarito:wght@400..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=12">
+  <script type="module" src="main.js?v=12"></script>
 </head>
 <body>
+<a class="skip" href="#projects" data-en="Skip to projects">Projelere geç</a>
+<p class="sr" id="a11yLive" aria-live="polite"></p>
 
-<div class="page">
-  <nav class="topbar" aria-label="Ana gezinme">
-    <a href="#" class="wordmark">
-      <img src="assets/avatar.jpg" width="34" height="34" alt="Ayşe Kıllı" class="nav-avatar">
-      <span class="logo-text">
-        <span class="logo-name">ayşe kıllı</span>
-        <span class="logo-mark" aria-hidden="true">ak/</span>
-      </span>
-    </a>
-    <div class="topbar-right">
-      <a href="#projects" data-tr="projeler" data-en="projects">projeler</a>
-      <a href="#skills" data-tr="araçlar" data-en="tools">araçlar</a>
-      <a href="#experience" data-tr="yolculuk" data-en="journey">yolculuk</a>
-      <a href="#contact" data-tr="iletişim" data-en="contact">iletişim</a>
-      <button type="button" id="langToggle" class="mono-btn" aria-label="Dil değiştir">[en]</button>
+<header class="hero" id="top">
+  <nav class="nav" aria-label="Ana gezinme" data-en-label="Main navigation">
+    <a class="me" href="#top"><img src="assets/avatar.jpg" width="44" height="44" alt="Ayşe Kıllı"></a>
+    <div class="nav-links">
+      <a href="#projects" data-en="Projects">Projeler</a>
+      <a href="#tools" data-en="Tools">Araçlar</a>
+      <a href="#journey" data-en="Journey">Yolculuk</a>
+      <a href="#contact" data-en="Contact">İletişim</a>
+    </div>
+    <div class="nav-tools">
+      <button type="button" id="ttsBtn" class="tool-btn" aria-pressed="false" aria-label="Sayfayı sesli oku" data-en-label="Read page aloud">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>
+      </button>
+      <button type="button" id="themeBtn" class="tool-btn" aria-pressed="false" aria-label="Koyu temaya geç" data-en-label="Switch to dark theme">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+      </button>
+      <button type="button" id="cbBtn" class="tool-btn" aria-pressed="false" aria-label="Renk körü modunu aç" data-en-label="Enable color-blind mode">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg>
+      </button>
+      <button type="button" id="lang" class="tool-btn" lang="en" aria-label="Switch to English">EN</button>
     </div>
   </nav>
+  <h1>Ayşe Kıllı</h1>
+  <div class="stage" id="stage" tabindex="0" role="group" aria-label="Etiketlerden kurulan sürü. Ok tuşlarıyla hayvanlar arasında gezin." data-en-label="A herd built from labels. Use the arrow keys to move between animals."></div>
+  <div class="eartag" id="eartag" aria-live="polite" hidden><b></b><span></span></div>
+  <div class="intro">
+    <p data-en="I’m a 4th-year computer engineering student at Muğla Sıtkı Koçman University. Right now I’m building the social lexicon platform Sözcüklük and Data Wrangle Assist, alongside machine learning models and real-time web games like KONSEY.">Muğla Sıtkı Koçman Üniversitesi’nde bilgisayar mühendisliği 4. sınıf öğrencisiyim. Şu sıralar sosyal sözlük platformu Sözcüklük ve veri temizleme stüdyosu Data Wrangle Assist üzerinde çalışıyor; makine öğrenmesi modelleri ve KONSEY gibi gerçek zamanlı web deneyimleri üretiyorum.</p>
+    <p class="links">
+      <a href="mailto:kll.aye.07@gmail.com" data-en="Email">E-posta</a>
+      <a href="https://github.com/aysekilli" target="_blank" rel="noopener noreferrer">GitHub</a>
+      <a href="https://www.linkedin.com/in/ay%C5%9Fe-k%C4%B1ll%C4%B1-497545296/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      <button type="button" class="speak" data-en="Listen to intro">Girişi dinle</button>
+    </p>
+  </div>
+</header>
 
-  <header class="intro">
-    <div>
-      <p class="eyebrow">
-        <span data-tr="bilgisayar mühendisliği · 4. sınıf · muğla" data-en="computer engineering · 4th year · muğla">bilgisayar mühendisliği · 4. sınıf · muğla</span>
-      </p>
-      <h1 class="intro-title"
-          data-tr="Merhaba, ben <em>Ayşe</em>. Veri, görüntü işleme ve küçük yazılım araçları üzerine çalışıyorum."
-          data-en="Hi, I’m <em>Ayşe</em>. I build machine learning models, computer vision experiments, and small software tools.">
-        Merhaba, ben <em>Ayşe</em>. Veri, görüntü işleme ve küçük yazılım araçları üzerine çalışıyorum.
-      </h1>
-      <p class="intro-copy"
-         data-tr="Muğla Sıtkı Koçman Üniversitesi’nde 4. sınıf öğrencisiyim. Çiftlik hayvanı segmentasyonundan bebek ağlama sınıflandırmasına, SSH saldırı tespitinden veri temizleme araçlarına kadar gerçek problemlere dokunan şeyler üretmeyi seviyorum."
-         data-en="I’m a 4th-year computer engineering student at Muğla Sıtkı Koçman University. From farm animal segmentation and baby cry classification to SSH intrusion detection and data cleaning tools, I like building things grounded in real problems.">
-        Muğla Sıtkı Koçman Üniversitesi’nde 4. sınıf öğrencisiyim. Çiftlik hayvanı segmentasyonundan bebek ağlama sınıflandırmasına, SSH saldırı tespitinden veri temizleme araçlarına kadar gerçek problemlere dokunan şeyler üretmeyi seviyorum.
-      </p>
+<main>
+  <div id="projects">
+  <h2 class="sr" data-en="Projects">Projeler</h2>
 
-      <div class="now-note">
-        <div>
-          <span class="now-label" data-tr="şu sıralar" data-en="currently">şu sıralar</span>
-          <span data-tr="CSV ve Excel veri temizliğini tek tıkla görselleştirip pandas koduna çeviren Data Wrangle Assist üzerinde çalışıyorum."
-                data-en="working on Data Wrangle Assist — a visual CSV/Excel cleaning studio that exports runnable pandas code.">
-            CSV ve Excel veri temizliğini tek tıkla görselleştirip pandas koduna çeviren Data Wrangle Assist üzerinde çalışıyorum.
-          </span>
-        </div>
+  <section class="band seg">
+    <div class="text">
+      <h3 data-en="My model learned from this herd">Modelim bu sürüden öğrendi</h3>
+      <p data-en="Every animal on the hill is a label from my segmentation project, drawn point by point. I trained a 2.8M-parameter YOLO11 model on them in about an hour on a CUDA GPU, to find cows, sheep, horses and pigs and trace their outlines.">Tepedeki her hayvan, segmentasyon projemdeki nokta nokta çizilmiş bir etiket. Bu etiketlerle 2,8 milyon parametreli bir YOLO11 modelini CUDA GPU üzerinde yaklaşık bir saatte eğittim. Model inek, koyun, at ve domuzu bulup sınırlarını çiziyor.</p>
+    </div>
+    <ul class="fill" id="fill"></ul>
+    <div class="foot">
+      <p data-en="Each animal is filled up to its mask mAP50. The overall box score is 0.761, because the dataset’s fifth class, “undefined”, pulls the average down.">Her hayvan, maske mAP50 skoru kadar dolu. Genel kutu skoru 0,761, çünkü veri setindeki beşinci sınıf olan “undefined” ortalamayı aşağı çekiyor.</p>
+      <p class="stack">YOLO11, CUDA, OpenCV</p>
+      <p class="links"><a href="https://github.com/aysekilli/animalclassification" target="_blank" rel="noopener noreferrer" data-en="View the segmentation code">Segmentasyon kodunu gör</a> <button type="button" class="speak" data-en="Listen to section">Bölümü dinle</button></p>
+    </div>
+  </section>
+
+  <section class="band mast">
+    <div class="text">
+      <h3 data-en="Mastitis detection in dairy cows">İneklerde mastitis tespiti</h3>
+      <p data-en="I compared Random Forest, Logistic Regression and XGBoost for catching mastitis early from sensor data. All three scored perfectly, and that was the problem.">Sensör verisinden erken mastitis tespiti için Random Forest, Logistic Regression ve XGBoost’u karşılaştırdım. Üçü de kusursuz skor aldı. Sorun da buydu.</p>
+      <p data-en="Drag the threshold and see: a single temperature line separates the herd almost flawlessly. Real cows are not this tidy. I found the leaking column, removed it, and documented that the data is synthetic.">Eşiği sürükleyince görülüyor: tek bir sıcaklık çizgisi sürüyü neredeyse hatasız ayırıyor. Gerçek inekler bu kadar düzenli değildir. Sızıntı yapan sütunu bulup çıkardım ve verinin sentetik olduğunu belgeledim.</p>
+      <p class="stack">Scikit-learn, XGBoost, Pandas</p>
+      <p class="links"><a href="https://github.com/aysekilli/cowmastitisdetection" target="_blank" rel="noopener noreferrer" data-en="View the mastitis code">Mastitis kodunu gör</a> <button type="button" class="speak" data-en="Listen to section">Bölümü dinle</button></p>
+    </div>
+    <div class="demo">
+      <p class="readout" id="cowOut" aria-live="polite"></p>
+      <div class="plot">
+        <p class="axis" data-en="Somatic cell count">Somatik hücre sayısı</p>
+        <svg id="cowPlot" viewBox="0 0 800 480" role="img" aria-label="800 ineğin süt sıcaklığı ve somatik hücre sayısı" data-en-label="Milk temperature and somatic cell count of 800 cows"></svg>
+        <input type="range" id="cowCut" min="34" max="39.5" step="0.05" value="38" aria-label="Sıcaklık eşiği" data-en-label="Temperature threshold">
+        <p class="axis ends"><span>34 °C</span><span data-en="Milk temperature">Süt sıcaklığı</span><span id="cowMax"></span></p>
       </div>
+      <p class="key"><span class="k healthy" data-en="healthy">sağlıklı</span><span class="k sick" data-en="mastitis">mastitis</span><span class="k wrong" data-en="misclassified">yanlış tahmin</span></p>
+    </div>
+  </section>
 
-      <div class="intro-links">
-        <a class="pill-link" href="https://github.com/aysekilli" target="_blank" rel="noopener noreferrer">
-          <svg class="icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
-          GitHub ↗
-        </a>
-        <a class="pill-link" href="https://www.linkedin.com/in/ay%C5%9Fe-k%C4%B1ll%C4%B1-497545296/" target="_blank" rel="noopener noreferrer">
-          <svg class="icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
-          LinkedIn ↗
-        </a>
-        <a class="pill-link coral" href="mailto:kll.aye.07@gmail.com">
-          <svg class="icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
-          kll.aye.07@gmail.com
-        </a>
-        <button type="button" id="copyEmailBtn" class="pill-link coral">
-          <svg class="icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>
-          <span data-tr="kopyala" data-en="copy">kopyala</span>
-        </button>
+  <section class="band echo">
+    <div class="text wide">
+      <h3>EchoBaby</h3>
+      <div>
+        <p data-en="A model that sorts baby cries into hungry and not hungry, using mel-spectrograms and a custom CNN. It reaches about 83% test accuracy. I also analysed why live microphone audio is harder for it, and put a demo online.">Bebek ağlamalarını mel-spektrogram ve özel bir CNN ile aç / aç değil olarak ayıran model. Test doğruluğu yaklaşık %83. Canlı mikrofonda neden zorlandığını da inceledim ve herkesin deneyebileceği bir demo yayınladım.</p>
+        <p data-en="The hard part came first. The same recording sat in several folders, often under different labels.">Zor kısım en baştaydı. Aynı kayıt birkaç klasörde birden duruyordu, çoğu zaman farklı etiketlerle.</p>
       </div>
     </div>
-  </header>
+    <canvas id="cries" role="img"></canvas>
+    <div class="row">
+      <button type="button" class="btn" id="cryBtn"></button>
+      <p class="readout" id="cryOut" aria-live="polite"></p>
+    </div>
+    <p class="key"><span class="k sick" data-en="hungry">aç</span><span class="k other" data-en="other cries">diğer ağlamalar</span><span class="k non" data-en="not a cry">ağlama değil</span><span class="k wrong" data-en="contradicting labels">çelişen etiket</span></p>
+    <p class="stack">TensorFlow/Keras, Librosa, Streamlit</p>
+    <p class="links"><a href="https://echobaby-demo.streamlit.app/" target="_blank" rel="noopener noreferrer" data-en="Try the live demo">Canlı demoyu dene</a> <a href="https://github.com/EchoBaby-BabyCryClassification/EchoBaby" target="_blank" rel="noopener noreferrer" data-en="View the EchoBaby code">EchoBaby kodunu gör</a> <button type="button" class="speak" data-en="Listen to section">Bölümü dinle</button></p>
+  </section>
 
-  <main>
-    <section id="projects" class="block">
-      <div class="block-head">
-        <h2 class="block-title">
-          <span data-tr="projeler" data-en="projects">projeler</span>
-        </h2>
-        <div class="filters" role="group" aria-label="Proje filtresi">
-          <button type="button" class="filter-tab active" data-filter="all" aria-pressed="true" data-tr="hepsi (6)" data-en="all (6)">hepsi (6)</button>
-          <button type="button" class="filter-tab" data-filter="ml" aria-pressed="false" data-tr="ml &amp; cv" data-en="ml &amp; cv">ml &amp; cv</button>
-          <button type="button" class="filter-tab" data-filter="web" aria-pressed="false" data-tr="web &amp; araç" data-en="web &amp; tools">web &amp; araç</button>
-          <button type="button" class="filter-tab" data-filter="network" aria-pressed="false" data-tr="ağ" data-en="network">ağ</button>
-        </div>
+  <section class="band ssh">
+    <div class="demo">
+      <svg id="tally" viewBox="0 0 420 260" aria-hidden="true"><path class="ghost" d="M60 30v200M150 26v204M240 32v200M330 28v202"/><path d="M60 30v200"/><path d="M150 26v204"/><path d="M240 32v200"/><path d="M330 28v202"/><path class="slash" d="M14 206 400 58"/></svg>
+      <div class="row">
+        <button type="button" class="btn yellow" id="sshBtn"></button>
+        <p class="readout" id="sshOut" aria-live="polite"></p>
       </div>
+      <ol class="log" id="sshLog" aria-hidden="true"></ol>
+    </div>
+    <div class="text">
+      <h3 data-en="Five wrong passwords and you’re out">Beş yanlış şifre, kapı kapanır</h3>
+      <p data-en="An SSH brute-force detector. It reads the authentication log, counts failed logins per IP address, and blocks the address after the fifth failure within 60 seconds. The block lasts an hour.">SSH brute-force tespit ve IP engelleme aracı. Giriş kayıtlarını okur, her IP adresinin hatalı denemelerini sayar ve 60 saniye içindeki beşinci hatada adresi engeller. Engel bir saat sürer.</p>
+      <p class="stack">Python, SSH, Linux</p>
+      <p class="links"><a href="https://github.com/aysekilli/ComNetSec-Project" target="_blank" rel="noopener noreferrer" data-en="View the SSH detector code">SSH aracının kodunu gör</a> <button type="button" class="speak" data-en="Listen to section">Bölümü dinle</button></p>
+    </div>
+  </section>
 
-      <ul class="project-grid">
-        <li class="project-card" data-cat="ml web">
-          <div class="project-visual" aria-hidden="true">
-            <svg width="320" height="140" viewBox="0 0 320 140" xmlns="http://www.w3.org/2000/svg">
-              <rect width="320" height="140" fill="#f2f2f0"/>
-              <g transform="translate(36,22)">
-                <rect x="0" y="0" width="28" height="28" rx="4" fill="#0a0a0a"/>
-                <rect x="34" y="0" width="28" height="28" rx="4" fill="#c9c9c9"/>
-                <rect x="68" y="0" width="28" height="28" rx="4" fill="#2b3dff" opacity="0.88"/>
-                <rect x="0" y="34" width="28" height="28" rx="4" fill="#c9c9c9"/>
-                <rect x="34" y="34" width="28" height="28" rx="4" fill="#0a0a0a"/>
-                <rect x="68" y="34" width="28" height="28" rx="4" fill="#6b6b6b" opacity="0.85"/>
-                <rect x="0" y="68" width="28" height="28" rx="4" fill="#2b3dff" opacity="0.88"/>
-                <rect x="34" y="68" width="28" height="28" rx="4" fill="#6b6b6b" opacity="0.85"/>
-                <rect x="68" y="68" width="28" height="28" rx="4" fill="#0a0a0a"/>
-              </g>
-              <g transform="translate(168,30)">
-                <rect x="0" y="0" width="116" height="80" rx="8" fill="#ffffff" stroke="#0a0a0a" stroke-width="2"/>
-                <line x1="16" y1="24" x2="96" y2="24" stroke="#0a0a0a" stroke-width="3" stroke-linecap="round"/>
-                <line x1="16" y1="42" x2="78" y2="42" stroke="#2b3dff" stroke-width="3" stroke-linecap="round"/>
-                <line x1="16" y1="60" x2="88" y2="60" stroke="#6b6b6b" stroke-width="3" stroke-linecap="round"/>
-              </g>
-            </svg>
-          </div>
-          <div class="project-body">
-            <h3 class="project-name">Data Wrangle Assist</h3>
-            <p class="project-desc"
-               data-tr="Tekli ve çoklu CSV/Excel dosyaları için görsel veri temizleme ve EDA stüdyosu. SHA-256 ile duplicate dosyaları ayıklama, eksik veri/outlier temizliği, korelasyon matrisi ve canlı pandas script dışa aktarımı."
-               data-en="Visual data cleaning and EDA studio for single and multi-CSV/Excel files. SHA-256 duplicate file removal, missing value & outlier handling, correlation heatmaps, and live runnable pandas script export.">
-              Tekli ve çoklu CSV/Excel dosyaları için görsel veri temizleme ve EDA stüdyosu. SHA-256 ile duplicate dosyaları ayıklama, eksik veri/outlier temizliği, korelasyon matrisi ve canlı pandas script dışa aktarımı.
-            </p>
-            <div class="project-tags">
-              <span class="tag primary">FastAPI</span>
-              <span class="tag coral">React</span>
-              <span class="tag teal">Pandas</span>
-              <span class="tag amber">Plotly</span>
-            </div>
-            <div class="project-links">
-              <a class="card-main-link" href="https://github.com/aysekilli/data-wrangle-assist" target="_blank" rel="noopener noreferrer">
-                <svg class="icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
-                <span data-tr="kod ↗" data-en="code ↗">kod ↗</span>
-              </a>
-            </div>
-          </div>
-        </li>
-
-        <li class="project-card" data-cat="ml">
-          <div class="project-visual" aria-hidden="true">
-            <svg width="320" height="140" viewBox="0 0 320 140" xmlns="http://www.w3.org/2000/svg">
-              <rect width="320" height="140" fill="#f2f2f0"/>
-              <g fill="#2b3dff" transform="translate(36,20)">
-                <rect x="0" y="42" width="10" height="20" rx="5"/>
-                <rect x="18" y="26" width="10" height="52" rx="5"/>
-                <rect x="36" y="14" width="10" height="76" rx="5" fill="#0a0a0a"/>
-                <rect x="54" y="30" width="10" height="44" rx="5"/>
-                <rect x="72" y="8" width="10" height="88" rx="5" fill="#0a0a0a"/>
-                <rect x="90" y="22" width="10" height="60" rx="5" fill="#6b6b6b"/>
-                <rect x="108" y="34" width="10" height="36" rx="5"/>
-                <rect x="126" y="16" width="10" height="72" rx="5" fill="#0a0a0a"/>
-                <rect x="144" y="28" width="10" height="48" rx="5"/>
-                <rect x="162" y="12" width="10" height="80" rx="5" fill="#6b6b6b"/>
-                <rect x="180" y="24" width="10" height="56" rx="5"/>
-                <rect x="198" y="38" width="10" height="28" rx="5" fill="#0a0a0a"/>
-                <rect x="216" y="20" width="10" height="64" rx="5"/>
-                <rect x="234" y="38" width="10" height="28" rx="5"/>
-              </g>
-            </svg>
-          </div>
-          <div class="project-body">
-            <h3 class="project-name">EchoBaby</h3>
-            <p class="project-desc"
-               data-tr="Mel-spectrogram ve özel bir CNN mimarisi ile bebek ağlama seslerini Hungry / Not Hungry olarak sınıflandıran model (~%83 test doğruluğu). Canlı mikrofonda domain-shift analizi ve açık Streamlit demosu."
-               data-en="Binary classifier (Hungry / Not Hungry) for baby cries using Mel-spectrograms and a custom CNN (~83% test accuracy). Analyzed domain-shift on live microphone input and deployed a public Streamlit demo.">
-              Mel-spectrogram ve özel bir CNN mimarisi ile bebek ağlama seslerini Hungry / Not Hungry olarak sınıflandıran model (~%83 test doğruluğu). Canlı mikrofonda domain-shift analizi ve açık Streamlit demosu.
-            </p>
-            <div class="project-tags">
-              <span class="tag primary">TensorFlow/Keras</span>
-              <span class="tag coral">Librosa</span>
-              <span class="tag teal">Streamlit</span>
-            </div>
-            <div class="project-links">
-              <a class="card-main-link" href="https://github.com/EchoBaby-BabyCryClassification/EchoBaby" target="_blank" rel="noopener noreferrer">
-                <svg class="icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
-                <span data-tr="kod ↗" data-en="code ↗">kod ↗</span>
-              </a>
-              <a class="card-secondary-link" href="https://echobaby-demo.streamlit.app/" target="_blank" rel="noopener noreferrer">
-                <svg class="icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="6 3 20 12 6 21 6 3"/></svg>
-                <span data-tr="canlı demo ↗" data-en="live demo ↗">canlı demo ↗</span>
-              </a>
-            </div>
-          </div>
-        </li>
-
-        <li class="project-card" data-cat="ml">
-          <div class="project-visual" aria-hidden="true">
-            <svg width="320" height="140" viewBox="0 0 320 140" xmlns="http://www.w3.org/2000/svg">
-              <rect width="320" height="140" fill="#f2f2f0"/>
-              <rect x="44" y="24" width="112" height="92" rx="6" fill="#ffffff" stroke="#6b6b6b" stroke-width="2.5" stroke-dasharray="6 4"/>
-              <circle cx="100" cy="70" r="22" fill="#0a0a0a" opacity="0.22"/>
-              <path d="M44 38 V24 H58 M142 24 H156 V38 M44 102 V116 H58 M142 116 H156 V102" fill="none" stroke="#2b3dff" stroke-width="3.5" stroke-linecap="round"/>
-              <rect x="176" y="34" width="96" height="72" rx="6" fill="#f2f2f0" stroke="#0a0a0a" stroke-width="2"/>
-              <circle cx="224" cy="70" r="16" fill="#6b6b6b" opacity="0.75"/>
-            </svg>
-          </div>
-          <div class="project-body">
-            <h3 class="project-name"
-                data-tr="Hayvan Sınıflandırma &amp; Segmentasyon"
-                data-en="Animal Classification &amp; Segmentation">Hayvan Sınıflandırma &amp; Segmentasyon</h3>
-            <p class="project-desc"
-               data-tr="Görüntü segmentasyonu ile çiftlik hayvanlarını (inek, koyun, at, domuz) sınıflandırmak için CUDA GPU üzerinde ~1 saatte eğittiğim 2.8M parametreli Computer Vision modeli (0.761 mAP50)."
-               data-en="2.8M-parameter Computer Vision model trained in ~1 hour on CUDA GPU to classify and segment farm animals (cow, sheep, horse, pig) achieving 0.761 mAP50.">
-              Görüntü segmentasyonu ile çiftlik hayvanlarını (inek, koyun, at, domuz) sınıflandırmak için CUDA GPU üzerinde ~1 saatte eğittiğim 2.8M parametreli Computer Vision modeli (0.761 mAP50).
-            </p>
-            <div class="project-tags">
-              <span class="tag primary">YOLO</span>
-              <span class="tag amber">CUDA</span>
-              <span class="tag teal">OpenCV</span>
-            </div>
-            <div class="project-links">
-              <a class="card-main-link" href="https://github.com/aysekilli/animalclassification" target="_blank" rel="noopener noreferrer">
-                <svg class="icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
-                <span data-tr="kod ↗" data-en="code ↗">kod ↗</span>
-              </a>
-            </div>
-          </div>
-        </li>
-
-        <li class="project-card" data-cat="ml">
-          <div class="project-visual" aria-hidden="true">
-            <svg width="320" height="140" viewBox="0 0 320 140" xmlns="http://www.w3.org/2000/svg">
-              <rect width="320" height="140" fill="#f2f2f0"/>
-              <rect x="30" y="34" width="260" height="28" fill="#2b3dff" opacity="0.14"/>
-              <line x1="30" y1="62" x2="290" y2="62" stroke="#2b3dff" stroke-width="1.5" stroke-dasharray="5 4"/>
-              <polyline points="32,102 74,94 114,98 152,44 192,88 232,92 286,78" fill="none" stroke="#0a0a0a" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
-              <circle cx="152" cy="44" r="7" fill="#2b3dff"/>
-              <circle cx="152" cy="44" r="13" fill="none" stroke="#2b3dff" stroke-width="1.5" opacity="0.5"/>
-            </svg>
-          </div>
-          <div class="project-body">
-            <h3 class="project-name"
-                data-tr="İneklerde Mastitis Tespiti"
-                data-en="Mastitis Detection in Dairy Cows">İneklerde Mastitis Tespiti</h3>
-            <p class="project-desc"
-               data-tr="Sensör verilerini kullanarak erken Mastitis tespiti için Random Forest, Logistic Regression ve XGBoost karşılaştırması. Süreçte veri sızıntısı (data leakage) ve sentetik veri problemini yakalayıp belgeledim."
-               data-en="Comparative analysis with Random Forest, Logistic Regression, and XGBoost on sensor data for early Mastitis detection. Identified and documented data leakage and synthetic dataset artifacts.">
-              Sensör verilerini kullanarak erken Mastitis tespiti için Random Forest, Logistic Regression ve XGBoost karşılaştırması. Süreçte veri sızıntısı (data leakage) ve sentetik veri problemini yakalayıp belgeledim.
-            </p>
-            <div class="project-tags">
-              <span class="tag primary">Scikit-learn</span>
-              <span class="tag amber">XGBoost</span>
-              <span class="tag coral">Data Analysis</span>
-            </div>
-            <div class="project-links">
-              <a class="card-main-link" href="https://github.com/aysekilli/cowmastitisdetection" target="_blank" rel="noopener noreferrer">
-                <svg class="icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
-                <span data-tr="kod ↗" data-en="code ↗">kod ↗</span>
-              </a>
-            </div>
-          </div>
-        </li>
-
-        <li class="project-card" data-cat="network">
-          <div class="project-visual" aria-hidden="true">
-            <svg width="320" height="140" viewBox="0 0 320 140" xmlns="http://www.w3.org/2000/svg">
-              <rect width="320" height="140" fill="#f2f2f0"/>
-              <path d="M92 28 L136 44 V72 C136 96 116 110 92 118 C68 110 48 96 48 72 V44 Z" fill="#0a0a0a"/>
-              <path d="M78 72 L88 82 L108 60" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-              <g transform="translate(162,38)">
-                <rect x="0" y="0" width="118" height="14" rx="4" fill="#0a0a0a" opacity="0.22"/>
-                <rect x="0" y="24" width="92" height="14" rx="4" fill="#2b3dff" opacity="0.85"/>
-                <rect x="0" y="48" width="108" height="14" rx="4" fill="#6b6b6b" opacity="0.35"/>
-              </g>
-            </svg>
-          </div>
-          <div class="project-body">
-            <h3 class="project-name"
-                data-tr="SSH Brute-Force Tespit &amp; IP Engelleyici"
-                data-en="SSH Brute-Force Detector &amp; IP Blocker">SSH Brute-Force Tespit &amp; IP Engelleyici</h3>
-            <p class="project-desc"
-               data-tr="SSH kimlik doğrulama denemelerini izleyerek brute-force saldırılarını tespit eden ve şüpheli IP adreslerini otomatik engelleyen Python tabanlı ağ güvenliği aracı."
-               data-en="Python-based network security tool that monitors SSH login attempts, detects brute-force attacks, and blocks malicious IPs automatically.">
-              SSH kimlik doğrulama denemelerini izleyerek brute-force saldırılarını tespit eden ve şüpheli IP adreslerini otomatik engelleyen Python tabanlı ağ güvenliği aracı.
-            </p>
-            <div class="project-tags">
-              <span class="tag primary">Python</span>
-              <span class="tag teal">SSH</span>
-              <span class="tag coral">Linux</span>
-            </div>
-            <div class="project-links">
-              <a class="card-main-link" href="https://github.com/aysekilli/ComNetSec-Project" target="_blank" rel="noopener noreferrer">
-                <svg class="icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
-                <span data-tr="kod ↗" data-en="code ↗">kod ↗</span>
-              </a>
-            </div>
-          </div>
-        </li>
-
-        <li class="project-card" data-cat="web">
-          <div class="project-visual" aria-hidden="true">
-            <svg width="320" height="140" viewBox="0 0 320 140" xmlns="http://www.w3.org/2000/svg">
-              <rect width="320" height="140" fill="#f2f2f0"/>
-              <circle cx="160" cy="70" r="38" fill="#ffffff" stroke="#2b3dff" stroke-width="2.5"/>
-              <circle cx="160" cy="70" r="16" fill="#6b6b6b" opacity="0.8"/>
-              <circle cx="96" cy="48" r="10" fill="#0a0a0a"/>
-              <circle cx="224" cy="48" r="10" fill="#2b3dff"/>
-              <circle cx="96" cy="92" r="10" fill="#6b6b6b"/>
-              <circle cx="224" cy="92" r="10" fill="#6b6b6b"/>
-            </svg>
-          </div>
-          <div class="project-body">
-            <h3 class="project-name">KONSEY</h3>
-            <p class="project-desc"
-               data-tr="TypeScript ile geliştirilmiş gerçek zamanlı çok oyunculu diplomasi ve blöf parti oyunu."
-               data-en="Real-time multiplayer diplomacy and bluffing party game built with TypeScript.">
-              TypeScript ile geliştirilmiş gerçek zamanlı çok oyunculu diplomasi ve blöf parti oyunu.
-            </p>
-            <div class="project-tags">
-              <span class="tag coral">TypeScript</span>
-              <span class="tag amber">Multiplayer</span>
-              <span class="tag primary">Web</span>
-            </div>
-            <div class="project-links">
-              <a class="card-main-link" href="https://github.com/aysekilli/KONSEY" target="_blank" rel="noopener noreferrer">
-                <svg class="icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
-                <span data-tr="kod ↗" data-en="code ↗">kod ↗</span>
-              </a>
-            </div>
-          </div>
-        </li>
-      </ul>
-    </section>
-
-    <section id="skills" class="block">
-      <h2 class="block-title">
-        <span data-tr="araç kutusu" data-en="toolbox">araç kutusu</span>
-      </h2>
-      <div class="toolbox-grid">
-        <div class="tool-card coral">
-          <div class="tool-head">
-            <span data-tr="diller &amp; web" data-en="languages &amp; web">diller &amp; web</span>
-          </div>
-          <div class="tool-tags">
-            <span class="tag coral">Python</span>
-            <span class="tag coral">TypeScript</span>
-            <span class="tag">JavaScript</span>
-            <span class="tag">React</span>
-            <span class="tag">Vue.js</span>
-            <span class="tag">FastAPI</span>
-          </div>
-        </div>
-
-        <div class="tool-card primary">
-          <div class="tool-head">
-            <span data-tr="ml &amp; veri" data-en="ml &amp; data">ml &amp; veri</span>
-          </div>
-          <div class="tool-tags">
-            <span class="tag primary">Scikit-learn</span>
-            <span class="tag primary">TensorFlow / Keras</span>
-            <span class="tag">XGBoost</span>
-            <span class="tag">Pandas</span>
-            <span class="tag">NumPy</span>
-            <span class="tag">Plotly</span>
-          </div>
-        </div>
-
-        <div class="tool-card amber">
-          <div class="tool-head">
-            <span data-tr="görüntü &amp; ses" data-en="vision &amp; audio">görüntü &amp; ses</span>
-          </div>
-          <div class="tool-tags">
-            <span class="tag amber">YOLO</span>
-            <span class="tag amber">OpenCV</span>
-            <span class="tag">Object Detection</span>
-            <span class="tag">Segmentation</span>
-            <span class="tag">Librosa</span>
-            <span class="tag">CUDA</span>
-          </div>
-        </div>
-
-        <div class="tool-card teal">
-          <div class="tool-head">
-            <span data-tr="ağ &amp; sistem" data-en="network &amp; tools">ağ &amp; sistem</span>
-          </div>
-          <div class="tool-tags">
-            <span class="tag teal">Linux</span>
-            <span class="tag teal">Git</span>
-            <span class="tag">Streamlit</span>
-            <span class="tag">Conda</span>
-            <span class="tag" data-tr="Ağ Güvenliği" data-en="Network Security">Ağ Güvenliği</span>
-            <span class="tag">Cisco Packet Tracer</span>
-          </div>
-        </div>
+  <section class="band dw">
+    <div class="text wide">
+      <h3>Data Wrangle Assist</h3>
+      <div>
+        <p data-en="One of the tools I’m working on right now: a visual cleaning and exploration studio for CSV and Excel files. It finds duplicate files by SHA-256, fixes missing values and outliers, draws the correlation matrix, and writes the pandas script for every step.">Şu sıralar üzerinde çalıştığım araçlardan biri: CSV ve Excel dosyaları için görsel bir temizlik ve keşif stüdyosu. Kopya dosyaları SHA-256 ile bulur, eksik ve aykırı değerleri düzeltir, korelasyon matrisini çizer ve her adımın pandas kodunu yazar.</p>
+        <p data-en="Clean this small table. The code it writes is the same code the app exports.">Bu küçük tabloyu temizle. Yazılan kod, uygulamanın dışa aktardığı kodun aynısı.</p>
       </div>
-    </section>
-
-    <section id="experience" class="block">
-      <h2 class="block-title">
-        <span data-tr="yolculuk" data-en="journey">yolculuk</span>
-      </h2>
-      <ul class="timeline">
-        <li class="coral">
-          <span class="time-date" data-tr="2025 yaz" data-en="summer 2025">2025 yaz</span>
-          <strong data-tr="Frontend Stajyeri · Mava" data-en="Frontend Intern · Mava">Frontend Stajyeri · Mava</strong>
-          <p data-tr="20 günlük yaz stajı. TypeScript ve Vue.js kullanarak dinamik web arayüzleri geliştirdim."
-             data-en="20-day summer internship building dynamic web interfaces with TypeScript and Vue.js.">
-            20 günlük yaz stajı. TypeScript ve Vue.js kullanarak dinamik web arayüzleri geliştirdim.
-          </p>
-        </li>
-        <li>
-          <span class="time-date">2023 – 2027</span>
-          <strong data-tr="Bilgisayar Mühendisliği · Muğla Sıtkı Koçman Üniversitesi" data-en="Computer Engineering · Muğla Sıtkı Koçman University">Bilgisayar Mühendisliği · Muğla Sıtkı Koçman Üniversitesi</strong>
-          <p data-tr="4. sınıf · İngilizce öğretim · Hazırlıktan muaf (C1 İngilizce). Yazılım mühendisliği, bilgisayar ağları ve makine öğrenmesi odaklı."
-             data-en="4th year · English-medium · Prep exempt (C1 English). Focused on software engineering, computer networks, and machine learning.">
-            4. sınıf · İngilizce öğretim · Hazırlıktan muaf (C1 İngilizce). Yazılım mühendisliği, bilgisayar ağları ve makine öğrenmesi odaklı.
-          </p>
-        </li>
-      </ul>
-
-      <h3 class="subhead" data-tr="topluluklar" data-en="communities">topluluklar</h3>
-      <ul class="community-grid">
-        <li>
-          <span>Google Developer Student Clubs — Core Team</span>
-          <span class="status-tag active"><span class="status-dot" aria-hidden="true"></span><span data-tr="aktif" data-en="active">aktif</span></span>
-        </li>
-        <li>
-          <span data-tr="Veri Bilimi Topluluğu — Katılımcı" data-en="Data Science Community — Member">Veri Bilimi Topluluğu — Katılımcı</span>
-          <span class="status-tag active"><span class="status-dot" aria-hidden="true"></span><span data-tr="aktif" data-en="active">aktif</span></span>
-        </li>
-        <li>
-          <span data-tr="Avrupa Öğrencileri Forumu — Katılımcı" data-en="European Students' Forum — Member">Avrupa Öğrencileri Forumu — Katılımcı</span>
-          <span class="status-tag active"><span class="status-dot" aria-hidden="true"></span><span data-tr="aktif" data-en="active">aktif</span></span>
-        </li>
-        <li>
-          <span data-tr="IEEE RAS — Koordinasyon Ekibi" data-en="IEEE RAS — Coordination Team">IEEE RAS — Koordinasyon Ekibi</span>
-          <span class="status-tag" data-tr="eski üye" data-en="former">eski üye</span>
-        </li>
-        <li>
-          <span data-tr="Bilgisayar ve Bilişim Top. — Tasarım" data-en="Computer Science Society — Design">Bilgisayar ve Bilişim Top. — Tasarım</span>
-          <span class="status-tag" data-tr="eski üye" data-en="former">eski üye</span>
-        </li>
-        <li>
-          <span data-tr="Asya Kültürü Top. — Sosyal Medya" data-en="Asian Culture Community — Social Media">Asya Kültürü Top. — Sosyal Medya</span>
-          <span class="status-tag" data-tr="eski üye" data-en="former">eski üye</span>
-        </li>
-      </ul>
-    </section>
-
-    <section id="about" class="block">
-      <h2 class="block-title">
-        <span data-tr="kodun dışında" data-en="outside of code">kodun dışında</span>
-      </h2>
-      <p class="plain-p"
-         data-tr="Teknik işlerin dışında psikoloji ve felsefe okumak, bağlama çalmak, doğa yürüyüşlerine çıkmak ve yeni diller öğrenmekle vakit geçiriyorum. Öğrenci topluluklarında organizasyon ve tasarım tarafında yer almak da işin sosyal kısmını besliyor."
-         data-en="Outside of technical work, I spend time reading psychology and philosophy, playing the baglama, hiking, and learning languages. Helping out on the organization and design side of student communities keeps me grounded.">
-        Teknik işlerin dışında psikoloji ve felsefe okumak, bağlama çalmak, doğa yürüyüşlerine çıkmak ve yeni diller öğrenmekle vakit geçiriyorum. Öğrenci topluluklarında organizasyon ve tasarım tarafında yer almak da işin sosyal kısmını besliyor.
-      </p>
-      <div class="interest-chips">
-        <span class="interest-chip">
-          <span data-tr="Psikoloji &amp; Felsefe" data-en="Psychology &amp; Philosophy">Psikoloji &amp; Felsefe</span>
-        </span>
-        <span class="interest-chip">
-          <span data-tr="Bağlama" data-en="Baglama">Bağlama</span>
-        </span>
-        <span class="interest-chip">
-          <span data-tr="Doğa Yürüyüşü" data-en="Hiking">Doğa Yürüyüşü</span>
-        </span>
-        <span class="interest-chip">
-          <span data-tr="Dil Öğrenimi" data-en="Languages">Dil Öğrenimi</span>
-        </span>
+    </div>
+    <div class="bench">
+      <div>
+        <div class="row" id="dwBtns"></div>
+        <table id="dwTable"></table>
       </div>
-    </section>
+      <pre id="dwCode" tabindex="0" aria-label="pandas kodu" data-en-label="pandas code"></pre>
+    </div>
+    <p class="stack">FastAPI, React, Pandas, Plotly</p>
+    <p class="links"><a href="https://github.com/aysekilli/data-wrangle-assist" target="_blank" rel="noopener noreferrer" data-en="View the Data Wrangle Assist code">Data Wrangle Assist kodunu gör</a> <button type="button" class="speak" data-en="Listen to section">Bölümü dinle</button></p>
+  </section>
 
-    <section id="contact" class="contact-card">
-      <h2 class="block-title" data-tr="iletişim" data-en="contact">iletişim</h2>
-      <p class="contact-title"
-         data-tr="Bir proje, staj/iş fırsatı ya da sadece selam vermek için yazabilirsin."
-         data-en="Feel free to reach out about a project, an opportunity, or just to say hi.">
-        Bir proje, staj/iş fırsatı ya da sadece selam vermek için yazabilirsin.
-      </p>
-      <div class="contact-actions">
-        <a class="contact-btn" href="mailto:kll.aye.07@gmail.com">
-          <svg class="icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
-          kll.aye.07@gmail.com
-        </a>
-        <button type="button" id="copyEmailBtnFooter" class="contact-btn ghost">
-          <svg class="icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>
-          <span data-tr="kopyala" data-en="copy">kopyala</span>
-        </button>
-        <a class="contact-btn ghost" href="https://github.com/aysekilli" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
-        <a class="contact-btn ghost" href="https://www.linkedin.com/in/ay%C5%9Fe-k%C4%B1ll%C4%B1-497545296/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+  <section class="band soz" id="sozcukluk">
+    <div class="text">
+      <h3>Sözcüklük</h3>
+      <p data-en="My other current project: a social lexicon platform where people coin words, rewrite definitions across languages, build personal dictionaries, and revive forgotten Turkish words like “bitig” and “sükunet”.">Şu sıralar geliştirdiğim diğer proje: insanların yeni kelimeler türettiği, diller arası yeniden tanımladığı, kendi sözlüğünü kurduğu ve “bitig”, “sükunet” gibi unutulmuş Türkçe kelimeleri hortlattığı sosyal sözlük platformu.</p>
+      <p data-en="In Sözcüklük, #tags and [[concept]] notes weave into a live mind map. Pick a word pair on the right and build the shortest meaning bridge across the real graph.">Sözcüklük’te #etiketler ve [[kavram]] notları birbirine örülerek canlı bir zihin haritasına dönüşür. Sağda bir kelime çifti seçip gerçek kavram ağında en kısa anlam köprüsünü kur.</p>
+      <p class="stack">React, Express, Supabase, Wiktionary API</p>
+      <p class="links"><span data-en="In active development">Aktif geliştirme aşamasında</span> <button type="button" class="speak" data-en="Listen to section">Bölümü dinle</button></p>
+    </div>
+    <div class="demo">
+      <div class="row" id="sozPairs"></div>
+      <svg id="sozGraph" viewBox="0 0 680 360" role="img" aria-label="Sözcüklük kavram ağı" data-en-label="Sözcüklük concept graph"></svg>
+      <div class="row" id="sozNext"></div>
+      <div class="row">
+        <button type="button" class="btn" id="sozSolve" data-en="Build shortest bridge">En kısa köprüyü kur</button>
+        <button type="button" class="btn yellow" id="sozReset" data-en="Reset">Başa dön</button>
       </div>
-    </section>
-  </main>
+      <p class="readout" id="sozOut" aria-live="polite"></p>
+    </div>
+  </section>
 
-  <footer class="colophon">
-    <span>ayşe kıllı · 2026</span>
-    <span data-tr="düz html, css ve birkaç satır js." data-en="plain html, css, and a few lines of js.">düz html, css ve birkaç satır js.</span>
-  </footer>
-</div>
+  <section class="band kon" id="konsey">
+    <div class="text">
+      <h3>KONSEY</h3>
+      <p data-en="A real-time diplomacy and bluffing party game for 3-10 players in the browser, with built-in WebRTC voice chat, AI bot delegates, 85 crisis scenarios and secret pacts. Every country bends the rules in its own way.">3-10 kişiyle tarayıcıda oynanan, gerçek zamanlı bir diplomasi ve blöf parti oyunu. Dahili WebRTC sesli sohbeti, yapay zeka bot delegeleri, 85 kriz senaryosu ve gizli pakt sistemi var. Her ülke kuralları kendine göre büküyor.</p>
+      <p class="stack" data-en="TypeScript, React, Socket.IO, WebRTC">TypeScript, React, Socket.IO, WebRTC</p>
+      <p class="links"><a href="https://github.com/aysekilli/KONSEY" target="_blank" rel="noopener noreferrer" data-en="View the KONSEY code">KONSEY kodunu gör</a> <button type="button" class="speak" data-en="Listen to section">Bölümü dinle</button></p>
+    </div>
+    <div class="demo">
+      <div class="chamber">
+      <p class="motion" data-en="The penguin colony has seized a submarine. Motion: grant them 4 million tonnes of salmon a year.">Penguen kolonisi bir denizaltıyı ele geçirdi. Önerge: penguenlere yılda 4 milyon ton somon verilsin.</p>
+      <ul class="seats" id="seats"></ul>
+      </div>
+      <div class="picks">
+        <fieldset id="konCountry"><legend data-en="Your country">Ülken</legend></fieldset>
+        <fieldset id="konVote"><legend data-en="Your vote">Oyun</legend></fieldset>
+      </div>
+      <p class="readout" id="konOut" aria-live="polite"></p>
+    </div>
+  </section>
+  </div>
 
-<script src="script.js?v=7" defer></script>
+  <section class="plain" id="tools">
+    <div>
+      <h2 data-en="Tools">Araçlar</h2>
+      <p class="links"><button type="button" class="speak" data-en="Listen to section">Bölümü dinle</button></p>
+    </div>
+    <dl>
+      <div><dt data-en="Languages and web">Diller ve web</dt><dd>Python, TypeScript, JavaScript, React, Vue.js, FastAPI</dd></div>
+      <div><dt data-en="ML and data">Makine öğrenmesi ve veri</dt><dd>Scikit-learn, TensorFlow / Keras, XGBoost, Pandas, NumPy, Plotly</dd></div>
+      <div><dt data-en="Vision and audio">Görüntü ve ses</dt><dd>YOLO, OpenCV, Object Detection, Segmentation, Librosa, CUDA</dd></div>
+      <div><dt data-en="Network and systems">Ağ ve sistem</dt><dd data-en="Linux, Git, Streamlit, Conda, Network Security, Cisco Packet Tracer">Linux, Git, Streamlit, Conda, Ağ Güvenliği, Cisco Packet Tracer</dd></div>
+    </dl>
+  </section>
+
+  <section class="plain" id="journey">
+    <div>
+      <h2 data-en="Journey">Yolculuk</h2>
+      <p class="links"><button type="button" class="speak" data-en="Listen to section">Bölümü dinle</button></p>
+    </div>
+    <dl>
+      <div><dt data-en="Summer 2025">2025 yaz</dt><dd><b data-en="Frontend intern at Mava">Mava, frontend stajyeri</b><span data-en="A 20-day summer internship. I built dynamic web interfaces with TypeScript and Vue.js.">20 günlük yaz stajı. TypeScript ve Vue.js ile dinamik web arayüzleri geliştirdim.</span></dd></div>
+      <div><dt>2023-2027</dt><dd><b data-en="Muğla Sıtkı Koçman University, Computer Engineering">Muğla Sıtkı Koçman Üniversitesi, Bilgisayar Mühendisliği</b><span data-en="4th year, taught in English. Exempt from the prep year with C1 English. Focused on software engineering, computer networks and machine learning.">4. sınıf, İngilizce öğretim. C1 İngilizce ile hazırlıktan muaf. Yazılım mühendisliği, bilgisayar ağları ve makine öğrenmesi odaklı.</span></dd></div>
+      <div><dt data-en="Active communities">Aktif topluluklar</dt><dd><span data-en="Google Developer Student Clubs, core team">Google Developer Student Clubs, core team</span><span data-en="Data Science Community, member">Veri Bilimi Topluluğu, katılımcı</span><span data-en="European Students’ Forum, member">Avrupa Öğrencileri Forumu, katılımcı</span></dd></div>
+      <div><dt data-en="Past communities">Eski topluluklar</dt><dd><span data-en="IEEE RAS, coordination team">IEEE RAS, koordinasyon ekibi</span><span data-en="Computer Science Society, design">Bilgisayar ve Bilişim Topluluğu, tasarım</span><span data-en="Asian Culture Community, social media">Asya Kültürü Topluluğu, sosyal medya</span></dd></div>
+      <div><dt data-en="Outside of code">Kodun dışında</dt><dd><span data-en="I read psychology and philosophy, play the bağlama, go hiking and learn new languages. Helping with organisation and design in student communities feeds the social side.">Psikoloji ve felsefe okuyor, bağlama çalıyor, doğa yürüyüşlerine çıkıyor ve yeni diller öğreniyorum. Öğrenci topluluklarında organizasyon ve tasarım tarafında yer almak da işin sosyal kısmını besliyor.</span></dd></div>
+    </dl>
+  </section>
+</main>
+
+<footer id="contact">
+  <div class="parade" id="parade" aria-hidden="true"></div>
+  <div class="meadow">
+    <h2 data-en="Say hi">Selam ver</h2>
+    <p data-en="Write to me about a project, an internship or a job, or just to say hi.">Bir proje, staj ya da iş fırsatı için, ya da sadece selam vermek için yazabilirsin.</p>
+    <p class="mail"><a href="mailto:kll.aye.07@gmail.com">kll.aye.07@gmail.com</a></p>
+    <p class="links"><button type="button" id="copy" data-en="Copy address">Adresi kopyala</button> <a href="https://github.com/aysekilli" target="_blank" rel="noopener noreferrer">GitHub</a> <a href="https://www.linkedin.com/in/ay%C5%9Fe-k%C4%B1ll%C4%B1-497545296/" target="_blank" rel="noopener noreferrer">LinkedIn</a> <button type="button" class="speak" data-en="Listen to section">Bölümü dinle</button></p>
+    <p class="credit" data-en="Animal outlines: CV Project dataset on Roboflow Universe, CC BY 4.0.">Hayvan siluetleri: Roboflow Universe, CV Project veri seti, CC BY 4.0.</p>
+  </div>
+</footer>
 </body>
 </html>
